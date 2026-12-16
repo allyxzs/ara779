@@ -1,0 +1,18 @@
+[package]
+name = "ara779"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 779 Migrações Seguras — schema sem downtime, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara779"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara779"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
